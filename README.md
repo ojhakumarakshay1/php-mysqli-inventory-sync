@@ -1,4 +1,3 @@
-markdown
 # Plain PHP + `mysqli` Inventory & Marketplace Sync Sample
 
 A lightweight, framework-free PHP 8+ and MariaDB/MySQL reference implementation demonstrating patterns used in high-table-count legacy production systems:
