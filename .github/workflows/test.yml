@@ -15,7 +15,7 @@ jobs:
         image: mariadb:10.11
         env:
           MYSQL_ALLOW_EMPTY_PASSWORD: yes
-          MYSQL_DATABASE: inventory_sync
+          MYSQL_DATABASE: inventory_demo
         ports:
           - 3306:3306
         options: >-
@@ -38,7 +38,7 @@ jobs:
         run: find . -name "*.php" -exec php -l {} \;
 
       - name: Import database schema
-        run: mysql -h 127.0.0.1 -u root inventory_sync < schema.sql
+        run: mysql -h 127.0.0.1 -u root inventory_demo < schema.sql
 
       - name: Run integration tests
         run: php tests/run_tests.php
